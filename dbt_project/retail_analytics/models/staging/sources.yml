@@ -1,0 +1,37 @@
+
+version: 2
+
+sources:
+  - name: olist
+    description: "Raw data from Olist Brazilian E-commerce dataset"
+
+    database: retail_warehouse
+    schema: raw
+
+    tables:
+      - name: customers
+        description: "Customer information"
+
+      - name: orders
+        description: "Order transactions"
+
+      - name: order_items
+        description: "Products included in each order"
+
+      - name: products
+        description: "Product information"
+
+      - name: sellers
+        description: "Seller information"
+
+      - name: payments
+        description: "Payment transactions"
+
+      - name: reviews
+        description: "Customer reviews"
+
+      - name: geolocation
+        description: "Brazilian geolocation data"
+
+      - name: category_translation
+        description: "Product category translations"

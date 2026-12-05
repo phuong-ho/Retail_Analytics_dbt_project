@@ -1,0 +1,38 @@
+==================== 2026-12-05T11:19:13.817370Z | 01a245ed-fa8c-70a0-b381-0831b3f5bfbf ====================
+11:19:13.820818 [info ]: Installing dbt project and profile setup
+11:19:13.829115 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+11:19:13.830728 [info ]: Success Project created successfully!
+11:19:13.830942 [info ]: Info Project name: jaffle_shop
+11:19:13.830957 [info ]: Info Project directory: jaffle_shop
+11:19:13.831371 [info ]: Info Setting up your profile...
+11:19:13.831927 [info ]: Info Creating new profile...
+11:21:08.239399 [info ]: Success Profile written to /Users/phuongho/.dbt/profiles.yml
+11:21:08.240078 [info ]: Validating profile inputs, adapters, and connection
+
+11:21:08.240468 [info ]: dbt 2.0.13
+11:21:08.241525 [info ]: Started loading project
+11:21:08.261253 [info ]: Loading ~/.dbt/profiles.yml
+11:21:08.286997 [info ]: Finished loading project [  0.05s]
+11:21:08.290490 [error]: [InvalidConfig (dbt1005)]: Configuration Error: The 'postgres' adapter is not yet supported by dbt. Supported adapters: snowflake, bigquery, databricks, redshift, duckdb, salesforce, clickhouse. To use an experimental adapter, set the environment variable DBT_ALLOW_EXPERIMENTAL_ADAPTERS=true. Note that experimental adapters may be unstable and are not yet recommended for production use.
+11:21:08.606889 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error [1m 55s]
+==================== 2026-12-05T11:21:32.180600Z | 01a245f0-1713-7e71-aed2-0274bae9dd04 ====================
+11:21:32.180708 [info ]: Installing dbt project and profile setup
+11:21:32.180802 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+11:21:32.185176 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+11:21:32.185222 [info ]: Success Project created successfully!
+11:21:32.185240 [info ]: Info Project name: jaffle_shop_1
+11:21:32.185252 [info ]: Info Project directory: jaffle_shop_1
+11:21:49.843083 [info ]: Info Using existing profile 'jaffle_shop'
+11:21:49.844001 [info ]: Success Set profile 'jaffle_shop' in dbt_project.yml
+11:21:49.844066 [info ]: Validating profile inputs, adapters, and connection
+
+11:21:49.844108 [info ]: dbt 2.0.13
+11:21:49.844348 [info ]: Started loading project
+11:21:49.846317 [info ]: Loading ~/.dbt/profiles.yml
+11:21:49.846948 [info ]: Finished loading project [  0.00s]
+11:21:49.847063 [error]: [InvalidConfig (dbt1005)]: Configuration Error: The 'postgres' adapter is not yet supported by dbt. Supported adapters: snowflake, bigquery, databricks, redshift, duckdb, salesforce, clickhouse. To use an experimental adapter, set the environment variable DBT_ALLOW_EXPERIMENTAL_ADAPTERS=true. Note that experimental adapters may be unstable and are not yet recommended for production use.
+11:21:50.027295 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error [17.8s]

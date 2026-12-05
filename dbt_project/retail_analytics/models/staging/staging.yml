@@ -1,0 +1,98 @@
+
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Cleaned order-level data from the Olist raw orders table."
+    columns:
+      - name: order_id
+        description: "Unique identifier of an order."
+        tests:
+          - not_null
+          - unique
+
+      - name: customer_id
+        description: "Identifier of the customer associated with the order."
+        tests:
+          - not_null
+
+      - name: order_status
+        description: "Current order status in the source dataset."
+
+  - name: stg_customers
+    description: "Cleaned customer information."
+    columns:
+      - name: customer_id
+        description: "Customer identifier in the order system."
+        tests:
+          - not_null
+          - unique
+
+      - name: customer_unique_id
+        description: "Customer identifier across multiple purchases."
+        tests:
+          - not_null
+
+  - name: stg_order_items
+    description: "Cleaned order line item data."
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+
+      - name: product_id
+        tests:
+          - not_null
+
+      - name: price
+        description: "Product selling price."
+        tests:
+          - not_null
+
+  - name: stg_products
+    description: "Cleaned product attributes."
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_sellers
+    description: "Cleaned seller attributes."
+    columns:
+      - name: seller_id
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_payments
+    description: "Cleaned order payment transactions."
+    columns:
+      - name: order_id
+        tests:
+          - not_null
+
+      - name: payment_value
+        tests:
+          - not_null
+
+  - name: stg_reviews
+    description: "Cleaned customer reviews."
+    columns:
+      - name: review_id
+        tests:
+          - not_null
+
+      - name: order_id
+        tests:
+          - not_null
+
+  - name: stg_category_translation
+    columns:
+      - name: product_category_name
+        tests:
+          - not_null
+          - unique
+      - name: product_category_name_english
+        tests:
+          - not_null
